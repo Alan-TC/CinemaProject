@@ -1,11 +1,11 @@
 import { Component, inject, input } from '@angular/core';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { AsyncPipe, DatePipe } from '@angular/common';
 import { IMovie } from '../../core/movies/models/movie.interface';
 import { Observable, switchMap } from 'rxjs';
 import { MoviesService } from '../../core/movies/services/movies.service';
 import { toObservable } from '@angular/core/rxjs-interop';
-import { JoinPipe } from '../../../../../shared-lib/src/lib/core/pipes/join-pipe';
+import { JoinPipe } from 'shared-lib/utils';
 
 @Component({
   imports: [

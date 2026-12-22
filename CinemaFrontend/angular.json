@@ -27,9 +27,13 @@
               {
                 "glob": "**/*",
                 "input": "projects/admin-app/public"
+              },
+              {
+                "glob": "**/*",
+                "input": "projects/shared-lib/assets"
               }
             ],
-            "styles": ["projects/admin-app/src/styles.scss"]
+            "styles": ["projects/shared-lib/styles/styles.scss", "projects/admin-app/src/styles.scss"]
           },
           "configurations": {
             "production": {

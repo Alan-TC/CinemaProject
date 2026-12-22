@@ -1,12 +1,11 @@
-import { JoinPipe } from './../../../../../shared-lib/src/lib/core/pipes/join-pipe';
+import { JoinPipe } from 'shared-lib/utils';
 import { Component, inject, signal } from '@angular/core';
-import { SearchInputComponent } from '../../../../../shared-lib/src/lib/io/search-input/search-input.component';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { SearchInputComponent } from 'shared-lib/forms';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { DatePipe } from '@angular/common';
 import { MoviesService } from '../../core/movies/services/movies.service';
 import { Router } from '@angular/router';
 import { IMovie } from '../../core/movies/models/movie.interface';
-import { delay } from 'rxjs';
 
 @Component({
   imports: [

@@ -2,8 +2,8 @@ import { Component, inject, signal } from '@angular/core';
 import { TheatersLayoutService } from '../../core/theaters-layout/services/theaters-layout.service';
 import { Router } from '@angular/router';
 import { ITheaterLayout } from '../../core/theaters-layout/models/theater-layout.interface';
-import { SearchInputComponent } from '../../../../../shared-lib/src/lib/io/search-input/search-input.component';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { SearchInputComponent } from 'shared-lib/forms';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { DatePipe } from '@angular/common';
 import { LayoutPreviewComponent } from './components/layout-preview/layout-preview.component';
 

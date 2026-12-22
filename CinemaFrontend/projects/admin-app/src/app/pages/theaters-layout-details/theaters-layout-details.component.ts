@@ -2,7 +2,7 @@ import { Component, inject, input, OnInit, signal } from '@angular/core';
 import { TheatersLayoutService } from '../../core/theaters-layout/services/theaters-layout.service';
 import { IEditorGridLayout } from '../../core/theaters-layout/components/theater-layout-editor/models/editor-grid-layout.interface';
 import { TheaterLayoutEditorComponent } from '../../core/theaters-layout/components/theater-layout-editor/theater-layout-editor.component';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { ITheaterLayout } from '../../core/theaters-layout/models/theater-layout.interface';
 import { ICellType } from '../../core/theaters-layout/components/theater-layout-editor/models/cell-type.interface';
 

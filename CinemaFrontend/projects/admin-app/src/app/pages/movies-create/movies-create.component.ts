@@ -1,8 +1,6 @@
-import { MultipleSelectorComponent } from './../../../../../shared-lib/src/lib/io/multiple-selector/multiple-selector.component';
-import { ImageDropComponent } from './../../../../../shared-lib/src/lib/io/image-drop/image-drop.component';
+import { MultipleSelectorComponent, ImageDropComponent, ButtonComponent } from 'shared-lib/forms';
 import { Component, inject } from '@angular/core';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
-import { ButtonComponent } from '../../../../../shared-lib/src/lib/io/button/button.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { IMovieRequest } from '../../core/movies/models/movie-request.interface';
 import { MoviesService } from '../../core/movies/services/movies.service';

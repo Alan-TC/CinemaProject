@@ -1,6 +1,6 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
-import { OptionsMenuComponent,  OptionsMenuHeaderDirective, OptionsMenuContentDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
-import { SearchInputComponent } from '../../../../../shared-lib/src/lib/io/search-input/search-input.component';
+import { OptionsMenuComponent,  OptionsMenuHeaderDirective, OptionsMenuContentDirective } from 'shared-lib/ui';
+import { SearchInputComponent } from 'shared-lib/forms';
 import { ISessionSummary } from '../../core/sessions/models/session-summary.interface';
 import { SessionsService } from '../../core/sessions/services/sessions.service';
 import { DatePipe } from '@angular/common';

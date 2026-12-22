@@ -1,11 +1,9 @@
-import { Component, inject, Signal } from '@angular/core';
-import { HeaderComponent } from '../../../../../shared-lib/src/lib/io/header/header.component';
-import { OptionsSelectorComponent } from '../../../../../shared-lib/src/lib/pages/options/options-selector/options-selector.component';
+import { Component, inject } from '@angular/core';
+import { HeaderComponent, OptionsSelectorComponent, LogoComponent } from 'shared-lib/ui';
 import { AuthService } from '../../core/auth/services/auth.service';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { filter, map } from 'rxjs';
-import { LogoComponent } from '../../../../../shared-lib/src/lib/brand/logo/logo.component';
 
 @Component({
   imports: [OptionsSelectorComponent, LogoComponent, HeaderComponent, RouterOutlet],

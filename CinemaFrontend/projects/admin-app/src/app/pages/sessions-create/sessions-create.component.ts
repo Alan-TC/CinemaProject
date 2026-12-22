@@ -1,10 +1,9 @@
 import { Component, inject } from '@angular/core';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
-import { InfiniteSelectorComponent } from '../../../../../shared-lib/src/lib/io/infinite-selector/infinite-selector.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
+import { InfiniteSelectorComponent, ButtonComponent } from 'shared-lib/forms';
 import { MoviesService } from '../../core/movies/services/movies.service';
 import { map, Observable } from 'rxjs';
 import { TheatersLayoutService } from '../../core/theaters-layout/services/theaters-layout.service';
-import { ButtonComponent } from '../../../../../shared-lib/src/lib/io/button/button.component';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { IMovieSelector } from '../../core/movies/models/movie-selector.interface';
 import { ITheaterLayoutSelector } from '../../core/theaters-layout/models/theater-layout-selector.interface';

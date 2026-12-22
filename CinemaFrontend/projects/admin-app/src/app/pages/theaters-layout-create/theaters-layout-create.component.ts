@@ -1,8 +1,8 @@
 import { Component, inject, signal } from '@angular/core';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { TheaterLayoutEditorComponent } from '../../core/theaters-layout/components/theater-layout-editor/theater-layout-editor.component';
 import { IEditorGridLayout } from '../../core/theaters-layout/components/theater-layout-editor/models/editor-grid-layout.interface';
-import { ButtonComponent } from '../../../../../shared-lib/src/lib/io/button/button.component';
+import { ButtonComponent } from 'shared-lib/forms';
 import { TheatersLayoutService } from '../../core/theaters-layout/services/theaters-layout.service';
 import { ITheaterLayoutRequest } from '../../core/theaters-layout/models/theater-layout-request.interface';
 import { IGridCell } from '../../core/theaters-layout/models/grid-cell.interface';
