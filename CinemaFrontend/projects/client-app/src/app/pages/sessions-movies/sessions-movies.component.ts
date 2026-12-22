@@ -1,4 +1,4 @@
-import { SearchInputComponent } from './../../../../../shared-lib/src/lib/io/search-input/search-input.component';
+import { SearchInputComponent } from 'shared-lib/forms';
 import { IMovie } from './../../core/movies/models/movie.interface';
 import { afterNextRender, Component, DestroyRef, inject, signal } from '@angular/core';
 import { MovieFilmComponent } from './movie-film/movie-film.component';

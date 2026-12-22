@@ -1,6 +1,6 @@
 import { Component, inject, signal } from '@angular/core';
 import { TicketCardComponent } from './ticket-card/ticket-card.component';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { ITicketSummary } from '../../core/tickets/models/tickets-summary.interface';
 import { TicketsService } from '../../core/tickets/services/tickets.service';
 import { Router } from '@angular/router';

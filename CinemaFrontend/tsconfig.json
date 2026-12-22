@@ -12,7 +12,7 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "paths": {
-      "shared-lib": ["./dist/shared-lib"]
+      "shared-lib/*": ["./projects/shared-lib/src/lib/*/public-api.ts"]
     },
     "target": "ES2022",
     "module": "preserve"

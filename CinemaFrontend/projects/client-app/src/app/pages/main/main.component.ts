@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { HeaderComponent } from '../../../../../shared-lib/src/lib/io/header/header.component';
+import { HeaderComponent } from 'shared-lib/ui';
 import { AuthService } from '../../core/auth/services/auth.service';
 import { NavigationEnd, Router, RouterOutlet } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';

@@ -2,7 +2,7 @@ import { Component, inject, input, output } from '@angular/core';
 import { ISession } from '../../../../core/sessions/models/session.interface';
 import { DatePipe } from '@angular/common';
 import { ClassIndPipe } from '../../../../core/movies/pipes/class-ind-pipe';
-import { ButtonComponent } from '../../../../../../../shared-lib/src/lib/io/button/button.component';
+import { ButtonComponent } from 'shared-lib/forms';
 import { Router } from '@angular/router';
 import { ISessionSeat } from '../../../../core/sessions/models/session-seat.interface';
 

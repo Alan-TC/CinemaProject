@@ -102,7 +102,7 @@
                 "input": "projects/shared-lib/assets"
               }
             ],
-            "styles": ["projects/client-app/src/styles.scss"]
+            "styles": ["projects/shared-lib/styles/styles.scss", "projects/client-app/src/styles.scss"]
           },
           "configurations": {
             "production": {

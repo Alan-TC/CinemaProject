@@ -1,5 +1,5 @@
 import { Router, RouterOutlet } from '@angular/router';
-import { OptionsSelectorComponent } from './../../../../../shared-lib/src/lib/pages/options/options-selector/options-selector.component';
+import { OptionsSelectorComponent } from 'shared-lib/ui';
 import { Component, inject } from '@angular/core';
 import { AuthService } from '../../core/auth/services/auth.service';
 

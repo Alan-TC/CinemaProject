@@ -1,5 +1,5 @@
 import { Component, inject, input, signal } from '@angular/core';
-import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from '../../../../../shared-lib/src/lib/pages/options/options-menu/options-menu.component';
+import { OptionsMenuComponent, OptionsMenuContentDirective, OptionsMenuHeaderDirective } from 'shared-lib/ui';
 import { ITicket } from '../../core/tickets/models/ticket.interface';
 import { TicketsService } from '../../core/tickets/services/tickets.service';
 import { Router } from '@angular/router';

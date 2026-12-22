@@ -1,6 +1,5 @@
-import { ButtonComponent } from './../../../../../shared-lib/src/lib/io/button/button.component';
-import { InputComponent } from './../../../../../shared-lib/src/lib/io/input/input.component';
-import { LogoComponent } from '../../../../../shared-lib/src/lib/brand/logo/logo.component';
+import { ButtonComponent, InputComponent } from 'shared-lib/forms';
+import { LogoComponent } from 'shared-lib/ui';
 import { Component, inject } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
