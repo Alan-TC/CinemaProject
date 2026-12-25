@@ -5,7 +5,7 @@ import { ICellType } from './models/cell-type.interface';
 
 @Component({
   imports: [FormsModule],
-  selector: 'app-theater-layout-editor',
+  selector: 'adm-theater-layout-editor',
   styleUrl: './theater-layout-editor.component.scss',
   templateUrl: './theater-layout-editor.component.html',
 })

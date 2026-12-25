@@ -16,7 +16,7 @@ import { LayoutPreviewComponent } from './components/layout-preview/layout-previ
     OptionsMenuContentDirective,
     DatePipe
   ],
-  selector: 'app-theaters-layout',
+  selector: 'adm-theaters-layout',
   styleUrl: './theaters-layout.component.scss',
   templateUrl: './theaters-layout.component.html',
 })

@@ -16,7 +16,7 @@ import { IMovie } from '../../core/movies/models/movie.interface';
     DatePipe,
     JoinPipe
   ],
-  selector: 'app-movies',
+  selector: 'adm-movies',
   styleUrl: './movies.component.scss',
   templateUrl: './movies.component.html',
 })

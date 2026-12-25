@@ -16,7 +16,7 @@ import { JoinPipe } from 'shared-lib/utils';
     OptionsMenuHeaderDirective,
     OptionsMenuContentDirective
   ],
-  selector: 'app-movies-details',
+  selector: 'adm-movies-details',
   styleUrl: './movies-details.component.scss',
   templateUrl: './movies-details.component.html',
 })

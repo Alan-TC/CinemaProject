@@ -20,7 +20,7 @@ import { Router } from '@angular/router';
     ButtonComponent,
     ReactiveFormsModule
   ],
-  selector: 'app-sessions-create',
+  selector: 'adm-sessions-create',
   styleUrl: './sessions-create.component.scss',
   templateUrl: './sessions-create.component.html',
 })

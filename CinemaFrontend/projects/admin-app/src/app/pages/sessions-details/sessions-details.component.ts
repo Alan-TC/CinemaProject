@@ -14,7 +14,7 @@ import { AsyncPipe, DatePipe } from '@angular/common';
     OptionsMenuHeaderDirective,
     OptionsMenuContentDirective,
   ],
-  selector: 'app-sessions-details',
+  selector: 'adm-sessions-details',
   styleUrl: './sessions-details.component.scss',
   templateUrl: './sessions-details.component.html',
 })

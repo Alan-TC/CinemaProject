@@ -16,7 +16,7 @@ import { Router } from '@angular/router';
     TheaterLayoutEditorComponent,
     ButtonComponent
   ],
-  selector: 'app-theaters-layout-create',
+  selector: 'adm-theaters-layout-create',
   styleUrl: './theaters-layout-create.component.scss',
   templateUrl: './theaters-layout-create.component.html',
 })

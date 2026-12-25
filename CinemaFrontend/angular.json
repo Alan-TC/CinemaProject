@@ -15,7 +15,7 @@
       },
       "root": "projects/admin-app",
       "sourceRoot": "projects/admin-app/src",
-      "prefix": "app",
+      "prefix": "adm",
       "architect": {
         "build": {
           "builder": "@angular/build:application",

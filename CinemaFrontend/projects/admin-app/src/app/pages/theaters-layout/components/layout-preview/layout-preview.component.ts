@@ -3,7 +3,7 @@ import { ILayoutGrid } from '../../../../core/theaters-layout/models/layout-grid
 
 @Component({
   imports: [],
-  selector: 'app-layout-preview',
+  selector: 'adm-layout-preview',
   styleUrl: './layout-preview.component.scss',
   templateUrl: './layout-preview.component.html'
 })

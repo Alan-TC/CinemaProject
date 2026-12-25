@@ -7,7 +7,7 @@ import { Router } from '@angular/router';
 
 @Component({
   imports: [ ButtonComponent, LogoComponent, InputComponent, ReactiveFormsModule ],
-  selector: 'app-login',
+  selector: 'adm-login',
   styleUrl: './login.component.scss',
   templateUrl: './login.component.html',
 })

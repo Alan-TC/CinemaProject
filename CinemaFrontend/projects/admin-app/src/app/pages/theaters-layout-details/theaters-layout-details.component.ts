@@ -13,7 +13,7 @@ import { ICellType } from '../../core/theaters-layout/components/theater-layout-
     OptionsMenuContentDirective,
     TheaterLayoutEditorComponent,
   ],
-  selector: 'app-theaters-layout-details',
+  selector: 'adm-theaters-layout-details',
   styleUrl: './theaters-layout-details.component.scss',
   templateUrl: './theaters-layout-details.component.html',
 })

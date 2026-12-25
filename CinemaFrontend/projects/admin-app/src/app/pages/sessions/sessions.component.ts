@@ -14,7 +14,7 @@ import { Router } from '@angular/router';
     OptionsMenuContentDirective,
     DatePipe
   ],
-  selector: 'app-sessions',
+  selector: 'adm-sessions',
   styleUrl: './sessions.component.scss',
   templateUrl: './sessions.component.html',
 })

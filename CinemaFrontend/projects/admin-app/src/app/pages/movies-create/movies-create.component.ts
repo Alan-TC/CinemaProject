@@ -16,7 +16,7 @@ import { Router } from '@angular/router';
     MultipleSelectorComponent,
     ImageDropComponent
   ],
-  selector: 'app-movies-create',
+  selector: 'adm-movies-create',
   styleUrl: './movies-create.component.scss',
   templateUrl: './movies-create.component.html',
 })

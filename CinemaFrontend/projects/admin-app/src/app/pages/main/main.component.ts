@@ -7,7 +7,7 @@ import { filter, map } from 'rxjs';
 
 @Component({
   imports: [OptionsSelectorComponent, LogoComponent, HeaderComponent, RouterOutlet],
-  selector: 'app-main',
+  selector: 'adm-main',
   styleUrl: './main.component.scss',
   templateUrl: './main.component.html',
 })

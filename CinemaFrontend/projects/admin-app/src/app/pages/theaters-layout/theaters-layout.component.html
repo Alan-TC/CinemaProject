@@ -24,7 +24,7 @@
           <tr (click)="onTheatersLayoutClick(theatersLayout.id)">
             <td class="inter-regular">{{ theatersLayout.tag }}</td>
             <td class="inter-regular">{{ theatersLayout.createdAt | date:'dd/MM/yyyy' }}</td>
-            <td><app-layout-preview [theaterLayout]="theatersLayout.layout"></app-layout-preview></td>
+            <td><adm-layout-preview [theaterLayout]="theatersLayout.layout"></adm-layout-preview></td>
           </tr>
         }
         @if(isLoading) {
