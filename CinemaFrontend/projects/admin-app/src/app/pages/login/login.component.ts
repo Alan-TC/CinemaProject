@@ -3,7 +3,7 @@ import { LogoComponent } from 'shared-lib/ui';
 import { Component, inject } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { AuthService } from '../../core/auth/services/auth.service';
-import { Router } from '@angular/router';
+import { createReturnUrlNavigator } from 'shared-lib/auth';
 
 @Component({
   imports: [ ButtonComponent, LogoComponent, InputComponent, ReactiveFormsModule ],
@@ -22,7 +22,7 @@ export class LoginComponent {
   });
 
   private readonly _authService = inject(AuthService);
-  private readonly _router = inject(Router);
+  private readonly navigateReturnUrl = createReturnUrlNavigator();
 
   onLogin() {
     if (this.loginForm.invalid) {
@@ -33,7 +33,7 @@ export class LoginComponent {
     this._authService.login(this.loginForm.value.email, this.loginForm.value.password)
       .subscribe({
         next: (_) => {
-          this._router.navigate(['/']);
+          this.navigateReturnUrl();
         },
         error: (error) => {
           if(error.status === 401) {

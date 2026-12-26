@@ -1,17 +1,16 @@
 import { Routes } from '@angular/router';
-import { authGuard } from './core/auth/guards/auth-guard';
-import { guestGuard } from './core/auth/guards/guest-guard';
+import { authGuard, guestGuard } from 'shared-lib/auth';
 
 export const routes: Routes = [
   {
     path: 'login',
     loadComponent: () => import('./pages/login/login.component').then(m => m.LoginComponent),
-    canActivate: [guestGuard()],
+    canActivate: [guestGuard],
   },
   {
     path: '',
     loadComponent: () => import('./pages/main/main.component').then(m => m.MainComponent),
-    canActivate: [authGuard()],
+    canActivate: [authGuard],
     runGuardsAndResolvers: 'always',
     children: [
       {
