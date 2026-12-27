@@ -1,0 +1,19 @@
+<div
+  #viewportContainer
+  class="viewport-container"
+  (wheel)="onWheel($event)"
+  (pointerdown)="onPointerDown($event)"
+  (pointermove)="onPointerMove($event)"
+  (pointerup)="onPointerUp($event)"
+  (pointercancel)="onPointerUp($event)"
+  (pointerleave)="onPointerUp($event)"
+>
+  <div
+    #viewportContent
+    class="viewport-content"
+    [style.scale]="calculatedScale()"
+    [style.transform]="'translate(' + translateX + 'px, ' + translateY + 'px)'"
+  >
+    <ng-content></ng-content>
+  </div>
+</div>
