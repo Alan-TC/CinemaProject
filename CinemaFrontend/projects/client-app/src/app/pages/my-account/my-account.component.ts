@@ -21,7 +21,7 @@ export class MyAccountComponent {
 
   onOptionsItemsActionHandler(action: string) {
     if (action === 'logout') {
-      this._authService.clear_tokens();
+      this._authService.logout();
       this._router.navigate(['/']);
     }
   }

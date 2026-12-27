@@ -1,6 +1,5 @@
 import { Routes } from '@angular/router';
-import { authGuard } from './core/auth/guards/auth-guard';
-import { guestGuard } from './core/auth/guards/guest-guard';
+import { authGuard, guestGuard } from 'shared-lib/auth';
 
 export const routes: Routes = [
   {
